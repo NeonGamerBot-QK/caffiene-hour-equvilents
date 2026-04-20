@@ -1,0 +1,576 @@
+[
+  {
+    "title": "Caffe Borghetti",
+    "caffeine_content": "30 mg",
+    "attributes": {
+      "Serving Size Borghetti": "Caffeine Content (mg)",
+      "1.5 oz (44 ml)": "30 mg",
+      "3 oz (88 ml)": "60 mg",
+      "Full 750 ml bottle": "Approximately 511 mg",
+      "Nutrient": "Amount per 100 ml",
+      "Calories": "180 kcal",
+      "Alcohol by Volume (ABV)": "25% (50 proof)",
+      "Sugar": "15-20 g",
+      "Carbohydrates": "15 g"
+    }
+  },
+  {
+    "title": "Root Beer Barq’s",
+    "caffeine_content": "22 mg",
+    "attributes": {
+      "Ingredient": "Ingredient",
+      "Carbonated Water": "Carbonated Water",
+      "High Fructose Corn Syrup": "High Fructose Corn Syrup",
+      "Sassafras Flavor": "Sassafras Flavor",
+      "Caffeine": "Caffeine",
+      "Version": "Caffeine (mg)",
+      "Original Barq’s": "22",
+      "Diet Barq’s": "22",
+      "Zero Sugar Barq’s": "22"
+    }
+  },
+  {
+    "title": "Starbucks Frappuccino Bottle",
+    "caffeine_content": "130 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "High",
+      "Serving Size": "13.7 fl oz",
+      "Serving Size (ml)": "405 ml",
+      "Sugar": "47 g",
+      "Calories": "300 kcal",
+      "Caffeine per fl oz": "9.5 mg/fl oz"
+    }
+  },
+  {
+    "title": "Bai Drinks",
+    "caffeine_content": "55 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Moderate",
+      "Serving Size": "18 fl oz",
+      "Serving Size (ml)": "532 ml",
+      "Sugar": "1 g",
+      "Calories": "10 kcal",
+      "Caffeine per fl oz": "3.06 mg/fl oz"
+    }
+  },
+  {
+    "title": "Taro Milk Tea",
+    "caffeine_content": "80–140 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Moderate",
+      "Serving Size": "16 fl oz",
+      "Serving Size (ml)": "473 ml",
+      "Sugar": "35–45 g",
+      "Calories": "250–300 kcal",
+      "Caffeine per fl oz": "5–8.75 mg/fl oz"
+    }
+  },
+  {
+    "title": "Pop & Bottle",
+    "caffeine_content": "30–120 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Moderate",
+      "Serving Size": "8 fl oz",
+      "Serving Size (ml)": "237 ml",
+      "Caffeine": "30–120 mg",
+      "Calories": "110–130 kcal",
+      "Sugar": "7–9 g",
+      "Caffeine per fl oz": "3.75–15 mg/fl oz"
+    }
+  },
+  {
+    "title": "Espresso Martini",
+    "caffeine_content": "30–70 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Mild",
+      "Serving Size": "4 fl oz",
+      "Serving Size (ml)": "118 ml",
+      "Caffeine": "30–70 mg",
+      "Calories": "200–250 kcal",
+      "Sugar": "11–23 g",
+      "Caffeine per fl oz": "7.5–17.5  mg/fl oz"
+    }
+  },
+  {
+    "title": "Cold Brew Negroni",
+    "caffeine_content": "30–70 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Mild",
+      "Serving Size": "4 fl oz",
+      "Serving Size (ml)": "118 ml",
+      "Caffeine": "30–70 mg",
+      "Calories": "190–220 kcal",
+      "Sugar": "10–14 g",
+      "Caffeine per fl oz": "7.5–17.5  mg/fl oz"
+    }
+  },
+  {
+    "title": "Affogato Espresso Martini",
+    "caffeine_content": "125–130 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Moderate",
+      "Serving Size": "7 fl oz",
+      "Serving Size (ml)": "207 ml",
+      "Caffeine": "125–130 mg",
+      "Calories": "360 kcal",
+      "Sugar": "28 g",
+      "Caffeine per fl oz": "17–18 mg/fl oz"
+    }
+  },
+  {
+    "title": "White Russian Cocktail",
+    "caffeine_content": "4–5 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Very Low",
+      "Serving Size": "4.5 fl oz",
+      "Serving Size (ml)": "133 ml",
+      "Caffeine": "4–5 mg",
+      "Calories": "303 kcal",
+      "Sugar": "13 g",
+      "Caffeine per fl oz": "1 mg/fl oz"
+    }
+  },
+  {
+    "title": "Stumptown Cold Brew Coffee",
+    "caffeine_content": "257–279 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Very High",
+      "Serving Size": "10.5 fl oz",
+      "Serving Size (ml)": "310 ml",
+      "Caffeine": "257–279 mg",
+      "Calories": "15 kcal",
+      "Sugar": "0 g",
+      "Caffeine per fl oz": "24–27 mg/fl oz"
+    }
+  },
+  {
+    "title": "Kahlúa Liqueur",
+    "caffeine_content": "5 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Low",
+      "Serving Size": "1.5 fl oz",
+      "Serving Size (ml)": "44 ml",
+      "Caffeine": "5 mg",
+      "Calories": "91 kcal",
+      "Sugar": "11 g",
+      "Caffeine per fl oz": "3.3 mg/fl oz"
+    }
+  },
+  {
+    "title": "Cutwater Espresso Martini",
+    "caffeine_content": "100 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Moderate",
+      "Serving Size": "12 fl oz",
+      "Serving Size (ml)": "355 ml",
+      "Caffeine": "100 mg",
+      "Calories": "240 kcal",
+      "Sugar": "12 g",
+      "Alcohol by Volume": "13% ABV",
+      "Caffeine per fl oz": "8 mg/fl oz"
+    },
+    "best_buy_link": "https://amzn.to/4rX9oFO"
+  },
+  {
+    "title": "Vitamin Water Focus",
+    "caffeine_content": "50 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Low to Moderate",
+      "Serving Size": "16.9 fl oz",
+      "Serving Size (ml)": "591 ml",
+      "Caffeine": "50 mg",
+      "Calories": "130 kcal",
+      "Sugar": "32 g",
+      "Caffeine per fl oz": "3 mg/fl oz"
+    }
+  },
+  {
+    "title": "Starbucks Pumpkin Spice Latte",
+    "caffeine_content": "75–150 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Moderate",
+      "Serving Size": "12–20 fl oz",
+      "Serving Size (ml)": "355–591 ml",
+      "Caffeine": "75–150 mg",
+      "Calories": "300–470 kcal",
+      "Sugar": "38–63 g",
+      "Caffeine per fl oz": "6–9  mg/fl oz"
+    }
+  },
+  {
+    "title": "Rise Brewing Co. Nitro Cold Brew",
+    "caffeine_content": "180 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "High",
+      "Serving Size": "7 fl oz",
+      "Serving Size (ml)": "207 ml",
+      "Caffeine": "180 mg",
+      "Calories": "10 kcal",
+      "Sugar": "0 g",
+      "Caffeine per fl oz": "25  mg/fl oz"
+    }
+  },
+  {
+    "title": "Caramel Ribbon Crunch Frappuccino",
+    "caffeine_content": "60 – 115 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Moderate",
+      "Serving Size": "12 – 24 fl oz",
+      "Serving Size (ml)": "355 – 710 ml",
+      "Caffeine": "60 – 115 mg",
+      "Calories": "370 – 600 kcal",
+      "Sugar": "46 – 80 g",
+      "Caffeine per fl oz": "4.8 – 5  mg/fl oz"
+    }
+  },
+  {
+    "title": "Starbucks Mocha Cookie Crumble Frappuccino",
+    "caffeine_content": "65 – 130 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Moderate",
+      "Serving Size": "12 – 24 fl oz",
+      "Serving Size (ml)": "355 – 710 ml",
+      "Caffeine": "65 – 130 mg",
+      "Calories": "370 – 590 kcal",
+      "Sugar": "45 – 80 g",
+      "Caffeine per fl oz": "5 – 5.5  mg/fl oz"
+    }
+  },
+  {
+    "title": "Victor Allen Twix Coffee",
+    "caffeine_content": "90–100 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Moderate",
+      "Serving Size": "8 fl oz",
+      "Serving Size (ml)": "237 ml",
+      "Caffeine": "90–100 mg",
+      "Calories": "0–5 kcal",
+      "Sugar": "0 g",
+      "Caffeine per fl oz": "11–13  mg/fl oz"
+    }
+  },
+  {
+    "title": "Victor Allen Snickers Coffee",
+    "caffeine_content": "90–100 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Moderate",
+      "Serving Size": "8 fl oz",
+      "Serving Size (ml)": "237 ml",
+      "Caffeine": "90–100 mg",
+      "Calories": "0–5 kcal",
+      "Sugar": "0 g",
+      "Caffeine per fl oz": "11–13  mg/fl oz"
+    }
+  },
+  {
+    "title": "Founders Breakfast Stout",
+    "caffeine_content": "50–70 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Moderate",
+      "Serving Size": "12 fl oz",
+      "Serving Size (ml)": "355 ml",
+      "Caffeine": "50–70 mg",
+      "Calories": "270 kcal",
+      "Sugar": "12 g",
+      "Caffeine per fl oz": "4–6  mg/fl oz"
+    },
+    "best_buy_link": "https://amzn.to/4iZBJY1"
+  },
+  {
+    "title": "Lagunitas Cappuccino Stout",
+    "caffeine_content": "20–75 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Low",
+      "Serving Size": "12 – 22 fl oz",
+      "Serving Size (ml)": "355 – 650 ml",
+      "Caffeine": "20–75 mg",
+      "Calories": "250–300 kcal",
+      "Sugar": "15–25 g",
+      "Caffeine per fl oz": "1.5–3.5  mg/fl oz"
+    }
+  },
+  {
+    "title": "Guinness Nitro Cold Brew Coffee",
+    "caffeine_content": "1.5–2 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Very Low",
+      "Serving Size": "14.9 fl oz",
+      "Serving Size (ml)": "440 ml",
+      "Caffeine": "1.5–2 mg",
+      "Calories": "114 kcal",
+      "Sugar": "10 g",
+      "Caffeine per fl oz": "0.1 mg/fl oz"
+    }
+  },
+  {
+    "title": "Buckfast Tonic Wine",
+    "caffeine_content": "225-280 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Moderate",
+      "Serving Size": "750 ml bottle",
+      "Caffeine": "225 mg per 750 ml bottle",
+      "Calories": "150 kcal",
+      "Sugar": "37 g",
+      "Caffeine per fl oz": "9 mg/fl oz"
+    }
+  },
+  {
+    "title": "Wandering Bear Cold Brew Coffee",
+    "caffeine_content": "150 – 300 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Extra Strong",
+      "Serving Size": "6 – 11 fl oz",
+      "Serving Size (ml)": "177 – 325 ml",
+      "Caffeine": "150 – 300 mg",
+      "Calories": "10 kcal",
+      "Sugar": "0 g",
+      "Caffeine per fl oz": "25 – 27  mg/fl oz"
+    },
+    "best_buy_link": "https://amzn.to/486evua"
+  },
+  {
+    "title": "Kona Brewing – Pipeline Porter",
+    "caffeine_content": "10–15 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Low",
+      "Serving Size": "12 fl. oz",
+      "Serving Size (ml)": "355 ml",
+      "Caffeine": "10–15 mg",
+      "Calories": "185 kcal",
+      "Sugar": "15 g",
+      "Caffeine per fl oz": "0.8–1.2  mg/fl oz"
+    },
+    "best_buy_link": "https://amzn.to/47SuSMd"
+  },
+  {
+    "title": "Dunkin’ Donuts Iced Mocha Coffee",
+    "caffeine_content": "150 – 360 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Moderate",
+      "Serving Size": "10 – 24 fl oz",
+      "Serving Size (ml)": "296 – 710 ml",
+      "Caffeine": "150 – 360 mg",
+      "Calories": "280 – 360 kcal",
+      "Sugar": "41 – 45 g",
+      "Caffeine per fl oz": "15 – 18  mg/fl oz"
+    },
+    "best_buy_link": "https://amzn.to/4oAWx9D"
+  },
+  {
+    "title": "SToK Cold Brew Coffee",
+    "caffeine_content": "145 – 215 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "High",
+      "Serving Size": "12 – 24 fl oz",
+      "Serving Size (ml)": "355 – 710 ml",
+      "Caffeine": "145 – 215 mg",
+      "Calories": "15 – 25 kcal",
+      "Sugar": "0 g",
+      "Caffeine per fl oz": "12 – 18  mg/fl oz"
+    },
+    "best_buy_link": "https://amzn.to/4tl9PKF"
+  },
+  {
+    "title": "Starbucks Cold Brew Coffee Concentrate",
+    "caffeine_content": "150 – 205 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "High",
+      "Serving Size": "12 – 16 fl oz",
+      "Serving Size (ml)": "355 – 473 ml",
+      "Caffeine": "150 – 205 mg",
+      "Calories": "5 kcal",
+      "Sugar": "0 g",
+      "Caffeine per fl oz": "12 – 13  mg/fl oz"
+    },
+    "best_buy_link": "https://amzn.to/3LZeSQr"
+  },
+  {
+    "title": "Georgia Coffee Original",
+    "caffeine_content": "30–40 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Moderate",
+      "Serving Size": "250g can",
+      "Serving Size (ml)": "250ml",
+      "Caffeine": "30–40 mg",
+      "Calories": "34 kcal",
+      "Sugar": "0 g",
+      "Caffeine per fl oz": "3.5–4.7  mg/fl oz"
+    },
+    "best_buy_link": "https://amzn.to/4ctM4u9"
+  },
+  {
+    "title": "Black Rifle Freedom Punch",
+    "caffeine_content": "200 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Moderate",
+      "Serving Size": "16 fl oz",
+      "Serving Size (ml)": "473 ml",
+      "Caffeine": "200 mg",
+      "Calories": "10 kcal",
+      "Sugar": "0 g",
+      "Caffeine per fl oz": "12–13  mg/fl oz"
+    },
+    "best_buy_link": "https://amzn.to/4s8oVCA"
+  },
+  {
+    "title": "Starbucks Pink Drink",
+    "caffeine_content": "35–70 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Moderate",
+      "Serving Size": "12 – 24 fl oz",
+      "Serving Size (ml)": "355 – 710 ml",
+      "Caffeine": "35–70 mg",
+      "Calories": "110–200 kcal",
+      "Sugar": "19 – 35 g",
+      "Caffeine per fl oz": "3 – 4  mg/fl oz"
+    },
+    "best_buy_link": "https://amzn.to/3P5jh5p"
+  },
+  {
+    "title": "Chameleon Cold Brew Coffee Espresso, Ready to Drink",
+    "caffeine_content": "240 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "High",
+      "Serving Size": "10 fl oz",
+      "Serving Size (ml)": "296 ml",
+      "Caffeine": "240 mg",
+      "Caffeine per fl oz": "24 mg/fl oz"
+    },
+    "best_buy_link": "https://amzn.to/4seaQ6D"
+  },
+  {
+    "title": "Starbucks Vanilla Frappuccino Bottles",
+    "caffeine_content": "45  mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Moderate",
+      "Total Caffeine": "45 mg",
+      "Serving Size": "9.5 fl oz",
+      "Serving Size (ml)": "281 ml",
+      "Sugar": "32 g",
+      "Calories": "200 kcal",
+      "Caffeine per fl oz": "4.7 mg/fl oz"
+    },
+    "best_buy_link": "https://amzn.to/4sQsrRE"
+  },
+  {
+    "title": "Starbucks Paradise Drink, Pineapple Passionfruit with Coconut Milk",
+    "caffeine_content": "5  mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Very Low",
+      "Total Caffeine": "5 mg",
+      "Serving Size": "14 fl oz",
+      "Serving Size (ml)": "414 ml",
+      "Sugar": "29 g",
+      "Calories": "150 kcal"
+    },
+    "best_buy_link": "https://amzn.to/4sVTTgT"
+  },
+  {
+    "title": "Starbucks Refreshers Peach Passion Fruit Sparkling Juice Blend",
+    "caffeine_content": "50  mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Moderate",
+      "Total Caffeine": "50 mg",
+      "Serving Size": "12 fl oz",
+      "Serving Size (ml)": "355 ml",
+      "Sugar": "20–22 g",
+      "Calories": "80–90 kcal",
+      "Caffeine per fl oz": "4–5"
+    },
+    "best_buy_link": "https://amzn.to/4uJ746J"
+  },
+  {
+    "title": "La Colombe Triple Draft Latte",
+    "caffeine_content": "175 – 200 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "High",
+      "Total Caffeine": "175 – 200 mg",
+      "Serving Size": "9 – 11 fl oz",
+      "Serving Size (ml)": "266 – 325 ml",
+      "Sugar": "10 g",
+      "Calories": "120 kcal",
+      "Caffeine per fl oz": "19 – 22 mg/fl oz"
+    },
+    "best_buy_link": "https://amzn.to/47CaKxf"
+  },
+  {
+    "title": "Death Wish Iced Coffee",
+    "caffeine_content": "300 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "Extremely High",
+      "Total Caffeine": "300 mg",
+      "Serving Size": "11 fl oz",
+      "Serving Size (ml)": "325 ml",
+      "Sugar": "0 g",
+      "Calories": "15 kcal",
+      "Caffeine per fl oz": "27 mg/fl oz"
+    },
+    "best_buy_link": "https://amzn.to/3O6MQn1"
+  },
+  {
+    "title": "Black Rifle Coffee Espresso Mocha",
+    "caffeine_content": "200 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "High",
+      "Total Caffeine": "200 mg",
+      "Serving Size": "12 fl oz",
+      "Serving Size (ml)": "355 ml",
+      "Sugar": "0 g",
+      "Calories": "5 kcal",
+      "Caffeine per fl oz": "16–17 mg/fl oz"
+    },
+    "best_buy_link": "https://amzn.to/3QodxUO"
+  },
+  {
+    "title": "Cold Brew High Brew Coffee",
+    "caffeine_content": "140 mg",
+    "attributes": {
+      "Attribute": "Value",
+      "Caffeine Level": "High",
+      "Total Caffeine": "140 mg",
+      "Serving Size": "8 fl oz",
+      "Serving Size (ml)": "240 ml",
+      "Sugar": "9 g",
+      "Calories": "50 kcal",
+      "Caffeine per fl oz": "17.5 mg/fl oz"
+    },
+    "best_buy_link": "https://amzn.to/4ce2pkP"
+  }
+]

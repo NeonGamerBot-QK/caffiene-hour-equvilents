@@ -3,7 +3,6 @@
 source "https://rubygems.org"
 
 # gem "rails"
-gem "sinatra"
 gem "faraday"
 gem "nokogiri"
 
